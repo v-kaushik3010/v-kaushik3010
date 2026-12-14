@@ -1,153 +1,211 @@
-# Hi there, I'm Varun Kaushik! 👋
+# 👋 Hello, I'm Varun Kaushik!
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Computer+Science+Student;Data+Analytics+Specialist;Full+Stack+Developer;Problem+Solver;Competitive+Programmer" alt="Typing SVG" />
-</div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=v-kaushik3010&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/v-kaushik3010?label=Followers&style=social" alt="GitHub followers" />
+```text
+ __     __  ______  ______  __  __  __
+ \ \   / / |  __  ||  __  ||  |/ / |  |
+  \ \_/ /  | |  | || |  | ||    /  |  |
+   \   /   | |__| || |__| ||  |\ \ |  |____
+    \_/    |______||______||__| \_\|_______|
+```
+
+### `Aspiring Software Engineer | Full-Stack Developer | ML & Data Enthusiast`
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=Building+scalable+web+applications;Exploring+AI+%26+Machine+Learning;Solving+300%2B+coding+challenges;Turning+ideas+into+real-world+solutions)](https://git.io/typing-svg)
+
+[![GitHub followers](https://img.shields.io/github/followers/v-kaushik3010?style=for-the-badge&logo=github&color=00FF88&labelColor=0D1117)](https://github.com/v-kaushik3010)
+[![Profile Views](https://komarev.com/ghpvc/?username=v-kaushik3010&style=for-the-badge&color=00FF88&label=PROFILE+VIEWS)](https://github.com/v-kaushik3010)
+
 </div>
 
 ---
 
-## 🚀 About Me
+## `> whoami`
 
-I'm a passionate **Computer Science student** specializing in **Data Analytics** at GLA University, Uttar Pradesh. Currently in my journey towards graduating in 2027, I'm dedicated to mastering the art of code and data science.
+```javascript
+const varun = {
+    name: "Varun Kaushik",
+    education: "B.Tech CSE (Data Analytics)",
+    university: "GLA University, Mathura",
+    graduation: 2027,
 
-- 🎓 **Education:** B.Tech in Computer Science (Data Analytics) - Expected 2027
-- 🏫 **University:** GLA University, Uttar Pradesh, India
-- 💻 **Focus Areas:** Data Analytics, Web Development, Competitive Programming
-- 🌱 **Currently Learning:** Advanced Data Structures, Machine Learning, Full Stack Development
-- 🎯 **Goal:** To become a proficient software engineer and data scientist
-- ⚡ **Fun Fact:** I love solving algorithmic challenges and building innovative projects!
+    role: "Aspiring Software Engineer",
+
+    interests: [
+        "Full-Stack Development",
+        "Data Structures & Algorithms",
+        "Machine Learning",
+        "Data Analytics"
+    ],
+
+    currentlyLearning: [
+        "Advanced DSA",
+        "Backend Engineering",
+        "Machine Learning"
+    ],
+
+    philosophy: "Learn. Build. Debug. Repeat."
+};
+
+console.log("Building something meaningful 🚀");
+```
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## `> tech_stack`
 
-<div align="center">
+**Languages**
 
-### Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Web Development
+**Full-Stack Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+**Data Science & Machine Learning**
 
-### Data Analytics
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-388E3C?style=for-the-badge&logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
 
-</div>
+**Tools & Platforms**
 
----
-
-## 🏆 Featured Projects
-
-### 🎯 [IPL Score Prediction](https://github.com/v-kaushik3010/IPL-Score-Prediction)
-Machine Learning project to predict IPL match scores using data analytics and predictive modeling.
-- **Tech Stack:** Python, Pandas, Scikit-learn
-- **Features:** Data preprocessing, feature engineering, model training
-
-### 📊 [SkillCred Delivery Partner Optimization](https://github.com/v-kaushik3010/skillcred-project-with-excel)
-Data analytics project focused on optimizing delivery partner profitability.
-- **Tech Stack:** Excel, Data Analysis
-- **Link:** [Project Demo](https://app.skillcred.co/projects/optimizing-delivery-partner-profitability)
-
-### 🌐 [Web Development Portfolio](https://github.com/v-kaushik3010/web-development)
-Comprehensive collection of web development projects and revisions.
-- **Tech Stack:** HTML, CSS, JavaScript
-- **Focus:** Frontend development and responsive design
-
-### ☕ [Java DSA Practice](https://github.com/v-kaushik3010/Java_super150)
-Collection of Java data structures and algorithms implementations.
-- **Tech Stack:** Java
-- **Focus:** Problem-solving and algorithmic thinking
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 📊 GitHub Statistics
+## `> featured_projects`
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=v-kaushik3010&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=v-kaushik3010&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
+<table>
+<tr>
+<td width="50%">
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=v-kaushik3010&theme=tokyonight" alt="GitHub Streak" />
-</div>
+### ⚔️ AlgoArena
 
-<div align="center">
-  <img src="https://ssr-contributions-svg.vercel.app/_/v-kaushik3010?chart=calendar&gap=0.6&scale=2&flatten=false&animation=wave&animation_duration=1&animation_delay=0.05&animation_amplitude=20&animation_frequency=0.1&animation_wave_center=10_0&format=svg&weeks=53&dark=true&theme=blue" alt="GitHub Contribution Calendar" />
-</div>
+Full-stack coding platform designed to help developers practice DSA, run code and track progress.
+
+**Tech:** MERN, JWT, REST APIs
+
+</td>
+<td width="50%">
+
+### 🚗 SafeDriveAI
+
+AI-powered road accident severity prediction using machine learning and real-world road condition features.
+
+**Tech:** Python, TensorFlow, XGBoost, Scikit-learn
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🏏 IPL Score Prediction
+
+Machine learning project for predicting IPL match scores through data preprocessing and predictive modeling.
+
+**Tech:** Python, Pandas, Scikit-learn
+
+[View Repository](https://github.com/v-kaushik3010/IPL-Score-Prediction)
+
+</td>
+<td width="50%">
+
+### 📊 Delivery Partner Optimization
+
+Data analytics project focused on identifying payment and profitability issues for delivery partners.
+
+**Tech:** Excel, SQL, Python, Pandas
+
+[View Repository](https://github.com/v-kaushik3010/skillcred-project-with-excel)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🏅 Competitive Programming
+## `> coding_profiles`
 
 <div align="center">
+
+| Platform | Achievement |
+|:---|:---|
+| 🟠 LeetCode | 300+ Problems Solved |
+| 🔵 Codeforces | Maximum Rating: 1335 |
+| 🟢 HackerRank | Python 5★, Java 3★ |
+| 💻 Problem Solving | Continuous DSA Practice |
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/vkaushik1530/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/kaushikvarun3010)
 
 </div>
 
-- 🎯 **LeetCode:** Active problem solver focusing on data structures and algorithms
-- 🏆 **Codeforces:** Competitive programming enthusiast
-- 💡 **Focus Areas:** Dynamic Programming, Graph Theory, String Algorithms
-
 ---
 
-## 📈 Current Focus
-
-- 🔍 **Data Analytics:** Advanced statistical analysis and machine learning
-- 🌐 **Full Stack Development:** Building end-to-end web applications
-- 🧮 **Competitive Programming:** Enhancing problem-solving skills
-- 🎓 **Academic Excellence:** Maintaining high performance in coursework
-
----
-
-## 🤝 Let's Connect!
+## `> github_stats`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/varun-kaushik-)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/v-kaushik3010)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/vkaushik1530/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/kaushikvarun3010)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=v-kaushik3010&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=FFFFFF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=v-kaushik3010&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=FFFFFF" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=v-kaushik3010&theme=dark&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88" />
+
+### Contribution Graph
+
+[![Varun's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=v-kaushik3010&bg_color=0d1117&color=00ff88&line=00ff88&point=ffffff&area=true&hide_border=true)](https://github.com/v-kaushik3010)
+
+</div>
+
+---
+
+## `> let's_connect`
+
+<div align="center">
+
+I'm always interested in collaborating on interesting projects, exploring new technologies and solving challenging problems.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/varun-kaushik-)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/v-kaushik3010)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/vkaushik1530/)
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Quote" />
+
+```text
+while(alive) {
+    learn();
+    build();
+    solveProblems();
+    repeat();
+}
+```
+
+### `> Thanks for visiting my profile!`
+
+**⭐ Building today. Innovating tomorrow.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,100:006633&height=100&section=footer" width="100%" />
+
 </div>
-
-<div align="center">
-  <h3>💡 "Code is like humor. When you have to explain it, it's bad." - Cory House</h3>
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer Wave" />
-</div>
-
-⭐️ From [v-kaushik3010](https://github.com/v-kaushik3010) | Made with ❤️ and lots of ☕
